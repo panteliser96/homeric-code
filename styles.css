@@ -375,3 +375,16 @@ button { font: inherit; color: inherit; }
 .b-map { width: 100%; aspect-ratio: 1; border-radius: 8px; background: #aad3df; }
 .b-map path { fill: #f4f1ea; stroke: #7fa9b8; stroke-width: .8; }
 .b-map circle { fill: #0b6e8f; stroke: #fff; stroke-width: 1; }
+
+/* ── Fourth case: pireashsa.gr mock ── */
+.browser--pireas .browser__body { background: #1d1b3f; padding: 0 0 22px; }
+.browser--pireas .b-nav { padding: 12px 22px; margin: 0; background: #2a2760; justify-content: center; }
+.browser--pireas .b-nav b { background: #e6e4f2; width: 96px; margin: 0 auto; }
+.b-event { height: 178px; margin-bottom: 18px; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; padding: 18px 22px; background: linear-gradient(180deg, rgba(29,27,63,.15) 0%, rgba(29,27,63,.85) 100%), repeating-linear-gradient(115deg, rgba(255,255,255,0) 0 22px, rgba(255,255,255,.12) 22px 24px), linear-gradient(180deg, #3b3a6e 0%, #7a5878 45%, #c9875f 75%, #3a2f3a 100%); }
+.b-event strong { display: block; height: 22px; width: 34%; border-bottom: 3px solid #f08a24; border-radius: 0 0 40% 40%; background: rgba(255,255,255,.9); margin-bottom: 4px; }
+.b-event em { display: block; height: 12px; width: 66%; background: #f3efe6; border-radius: 3px; }
+.b-event em.s { width: 52%; }
+.b-chips { display: flex; gap: 8px; margin-top: 6px; }
+.b-chips span { height: 16px; width: 30%; border-radius: 4px; background: rgba(29,27,63,.7); border: 1px solid #f08a24; }
+.browser--pireas .b-row { padding: 0 22px; }
+.browser--pireas .b-row b { background: #2a2760; border-color: #3a3780; }

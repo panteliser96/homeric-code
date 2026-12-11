@@ -141,6 +141,14 @@ button { font: inherit; color: inherit; }
 .sec__title { font: 400 clamp(2rem, 5vw, 4.4rem)/1.02 var(--serif); letter-spacing: -.035em; max-width: 20ch; margin-bottom: clamp(48px, 7vw, 96px); }
 
 /* Services — rhapsodies */
+/* compact services grid (homepage) */
+.svc { list-style: none; margin: 0 0 clamp(32px, 5vw, 56px); padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); column-gap: 32px; border-top: 1px solid var(--ink); }
+.svc li { border-bottom: 1px solid var(--line); }
+.svc a { display: flex; align-items: baseline; gap: 14px; padding: 18px 0; text-decoration: none; color: inherit; font: 400 clamp(1.05rem, 1.6vw, 1.3rem)/1.25 var(--serif); letter-spacing: -.01em; transition: color .3s, transform .4s var(--ease); }
+.svc a:hover { color: var(--clay); transform: translateX(6px); }
+.svc__num { color: var(--clay); min-width: 2.6em; font-size: .78rem; }
+@media (max-width: 960px) { .svc { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .svc { grid-template-columns: 1fr; } .svc a { padding: 14px 0; } }
 .rhaps { list-style: none; margin: 0; padding: 0; border-bottom: 1px solid var(--ink); }
 .rhap {
   position: relative; display: grid; grid-template-columns: 72px minmax(0, 1.1fr) minmax(0, 1fr) 230px; gap: 24px; align-items: baseline;

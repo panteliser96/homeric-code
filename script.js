@@ -14,8 +14,8 @@
   const en = {
     "skip": "Skip to content", "sound": "Lyre sound",
     "nav.services": "Services", "nav.process": "Process", "nav.work": "Work", "nav.contact": "Contact",
-    "hero.chios": "Chios", "hero.l1": "Websites", "hero.l2": "& applications,", "hero.l3": "made with measure.",
-    "hero.lead": "We design, develop and modernize websites and web applications, delivering reliable digital solutions tailored to the needs of every business.",
+    "hero.chios": "Chios", "hero.l1": "Websites", "hero.l2": "& applications,", "hero.l3": "in Chios, with measure.",
+    "hero.lead": "Websites, e-shops and web applications from Chios. We design, develop and modernize websites and web applications, delivering reliable digital solutions tailored to the needs of every business.",
     "hero.cta": "Start a project",
     "hero.hint": "↔ move your cursor across the strings",
     "hero.hintTouch": "↔ swipe across the strings",
@@ -86,14 +86,16 @@
     get(k) { try { return localStorage.getItem(k); } catch { return null; } },
     set(k, v) { try { localStorage.setItem(k, v); } catch { /* noop */ } }
   };
-  let lang = store.get("hc-lang") || ((navigator.language || "el").startsWith("el") ? "el" : "en");
+  // Default: Greek (also what search engines index). English only after the visitor picks it.
+  let lang = store.get("hc-lang") === "en" ? "en" : "el";
+  const titleEl = document.title;
   const t = k => dict[lang][k] ?? dict.el[k] ?? k;
 
   function applyLang() {
     root.lang = lang;
     $$("[data-i18n]").forEach(n => { n.textContent = t(n.dataset.i18n); });
     $("#langToggle").textContent = lang === "el" ? "EN" : "ΕΛ";
-    document.title = lang === "el" ? "Homeric Code — Ιστοσελίδες & Εφαρμογές" : "Homeric Code — Websites & Applications";
+    document.title = lang === "el" ? titleEl : "Web Design & E-shops in Chios | Homeric Code";
   }
   $("#langToggle").addEventListener("click", () => {
     lang = lang === "el" ? "en" : "el"; store.set("hc-lang", lang); applyLang();

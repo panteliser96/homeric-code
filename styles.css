@@ -157,6 +157,10 @@ button { font: inherit; color: inherit; }
 .rhap__tags { color: var(--mute); text-align: right; transition: color .3s; }
 .rhap:hover .rhap__num, .rhap:hover .rhap__tags { color: var(--ink); }
 .rhap:hover .rhap__title { transform: translateX(12px); }
+.rhap__title a { color: inherit; text-decoration: none; }
+.rhap__title a::after { content: " →"; color: var(--clay); transition: color .3s; }
+.rhap:hover .rhap__title a::after { color: var(--ink); }
+.rhap__title a:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
 
 /* Process — clay */
 .sec--clay { background: var(--clay); color: var(--ink); }

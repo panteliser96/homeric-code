@@ -14,12 +14,12 @@
   const en = {
     "skip": "Skip to content", "sound": "Lyre sound",
     "nav.services": "Services", "nav.process": "Process", "nav.work": "Work", "nav.contact": "Contact",
-    "hero.chios": "Chios", "hero.l1": "Websites", "hero.l2": "& applications,", "hero.l3": "in Chios, with measure.",
-    "hero.lead": "Websites, e-shops and web applications from Chios. We design, develop and modernize websites and web applications, delivering reliable digital solutions tailored to the needs of every business.",
+    "hero.chios": "Chios", "hero.l1": "Websites", "hero.l2": "& applications,", "hero.l3": "made with measure.",
+    "hero.lead": "Websites, e-shops and web applications, from Chios for all of Greece. We design, develop and modernize websites and web applications, delivering reliable digital solutions tailored to the needs of every business.",
     "hero.cta": "Start a project",
     "hero.hint": "↔ move your cursor across the strings",
     "hero.hintTouch": "↔ swipe across the strings",
-    "services.label": "Services", "services.title": "Nine areas of expertise. One goal: quality.",
+    "services.label": "Services", "services.title": "Nine areas of expertise. One goal: quality.", "services.all": "All services",
     "s1.t": "Website Design & Development", "s1.d": "We design and build modern business websites and e-shops, with a focus on aesthetics, functionality and user experience.",
     "s2.t": "Web Application Development", "s2.d": "We build custom applications, information systems and API integrations, tailored to your business needs.",
     "s3.t": "Technical Support & Maintenance", "s3.d": "We keep your digital infrastructure running smoothly and securely, with regular updates, backups and ongoing technical support.",
@@ -95,7 +95,7 @@
     root.lang = lang;
     $$("[data-i18n]").forEach(n => { n.textContent = t(n.dataset.i18n); });
     $("#langToggle").textContent = lang === "el" ? "EN" : "ΕΛ";
-    document.title = lang === "el" ? titleEl : "Web Design & E-shops in Chios | Homeric Code";
+    document.title = lang === "el" ? titleEl : "Web Design & E-shops across Greece | Homeric Code";
   }
   $("#langToggle").addEventListener("click", () => {
     lang = lang === "el" ? "en" : "el"; store.set("hc-lang", lang); applyLang();

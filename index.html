@@ -8,7 +8,7 @@
     gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Κατασκευή Ιστοσελίδων στη Χίο | Homeric Code</title>
+  <title>Κατασκευή Ιστοσελίδων & E-shop στη Χίο | Homeric Code</title>
   <meta name="description" content="Κατασκευή ιστοσελίδων, e-shop και web εφαρμογών στη Χίο. WordPress, WooCommerce, SEO, hosting και συντήρηση από την Homeric Code.">
   <link rel="canonical" href="https://homericcode.gr/">
   <meta name="robots" content="index, follow">
@@ -16,9 +16,8 @@
   <meta name="theme-color" content="#efeae0">
   <meta property="og:site_name" content="Homeric Code">
   <meta property="og:locale" content="el_GR">
-  <meta property="og:locale:alternate" content="en_US">
   <meta property="og:url" content="https://homericcode.gr/">
-  <meta property="og:title" content="Κατασκευή Ιστοσελίδων στη Χίο | Homeric Code">
+  <meta property="og:title" content="Κατασκευή Ιστοσελίδων & E-shop στη Χίο | Homeric Code">
   <meta property="og:description" content="Ιστοσελίδες, e-shop και web εφαρμογές με μέτρο. Σχεδιασμός, ανάπτυξη, SEO και συντήρηση από τη Χίο.">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://homericcode.gr/og-image.jpg">
@@ -27,6 +26,7 @@
   {
     "@context": "https://schema.org",
     "@type": "ProfessionalService",
+    "@id": "https://homericcode.gr/#business",
     "name": "Homeric Code",
     "description": "Σχεδιασμός, κατασκευή και συντήρηση ιστοσελίδων, ηλεκτρονικών καταστημάτων και web εφαρμογών στη Χίο.",
     "url": "https://homericcode.gr/",
@@ -67,7 +67,17 @@
       "Συντήρηση ιστοσελίδων",
       "SEO",
       "Φιλοξενία ιστοσελίδων & domain"
-    ]
+    ],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Υπηρεσίες",
+      "itemListElement": [
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Κατασκευή εταιρικής ιστοσελίδας", "url": "https://homericcode.gr/etairiki-istoselida/" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Κατασκευή e-shop", "url": "https://homericcode.gr/kataskevi-eshop/" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "SEO & Google Business Profile", "url": "https://homericcode.gr/seo-chios/" } },
+        { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Συντήρηση & φιλοξενία ιστοσελίδων", "url": "https://homericcode.gr/syntirisi-istoselidas/" } }
+      ]
+    }
   }
   </script>
   <script type="application/ld+json">
@@ -131,7 +141,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geologica:wght@300;400;500;600&family=Commissioner:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=17">
+  <link rel="stylesheet" href="styles.css?v=18">
 </head>
 <body>
   <a class="skip" href="#main" data-i18n="skip">Μετάβαση στο περιεχόμενο</a>
@@ -171,10 +181,10 @@
         <h1 class="hero__title">
           <span class="line"><span data-i18n="hero.l1">Ιστοσελίδες</span></span>
           <span class="line"><span data-i18n="hero.l2">& εφαρμογές,</span></span>
-          <span class="line line--ital"><span data-i18n="hero.l3">με μέτρο.</span></span>
+          <span class="line line--ital"><span data-i18n="hero.l3">στη Χίο, με μέτρο.</span></span>
         </h1>
         <div class="hero__side">
-          <p class="hero__lead" data-i18n="hero.lead">Σχεδιάζουμε, αναπτύσσουμε και εκσυγχρονίζουμε ιστοσελίδες και web εφαρμογές, προσφέροντας αξιόπιστες ψηφιακές λύσεις, προσαρμοσμένες στις ανάγκες κάθε επιχείρησης.</p>
+          <p class="hero__lead" data-i18n="hero.lead">Κατασκευή ιστοσελίδων, e-shop και web εφαρμογών στη Χίο. Σχεδιάζουμε, αναπτύσσουμε και εκσυγχρονίζουμε ιστοσελίδες και web εφαρμογές, προσφέροντας αξιόπιστες ψηφιακές λύσεις, προσαρμοσμένες στις ανάγκες κάθε επιχείρησης.</p>
           <a href="#contact" class="pill magnetic" data-cursor="→"><span data-i18n="hero.cta">Ξεκινάμε ένα έργο</span><b>→</b></a>
         </div>
       </div>
@@ -196,13 +206,13 @@
       <ol class="rhaps">
         <li class="rhap">
           <span class="rhap__num">Α΄</span>
-          <h3 class="rhap__title" data-i18n="s1.t">Σχεδιασμός & Ανάπτυξη Ιστοσελίδων</h3>
+          <h3 class="rhap__title"><a href="etairiki-istoselida/" data-i18n="s1.t">Σχεδιασμός & Ανάπτυξη Ιστοσελίδων</a></h3>
           <p class="rhap__desc" data-i18n="s1.d">Σχεδιάζουμε και αναπτύσσουμε σύγχρονες εταιρικές ιστοσελίδες και ηλεκτρονικά καταστήματα, με έμφαση στην αισθητική, τη λειτουργικότητα και την εμπειρία χρήστη.</p>
           <span class="rhap__tags mono">WordPress · WooCommerce</span>
         </li>
         <li class="rhap">
           <span class="rhap__num">Β΄</span>
-          <h3 class="rhap__title" data-i18n="s8.t">Ηλεκτρονικά Καταστήματα (E-shop)</h3>
+          <h3 class="rhap__title"><a href="kataskevi-eshop/" data-i18n="s8.t">Ηλεκτρονικά Καταστήματα (E-shop)</a></h3>
           <p class="rhap__desc" data-i18n="s8.d">Δημιουργούμε ολοκληρωμένα ηλεκτρονικά καταστήματα με εύκολη διαχείριση προϊόντων και παραγγελιών, ασφαλείς πληρωμές και ρυθμίσεις αποστολών, έτοιμα να πουλούν από την πρώτη μέρα.</p>
           <span class="rhap__tags mono">WooCommerce · Payments · Shipping</span>
         </li>
@@ -220,19 +230,19 @@
         </li>
         <li class="rhap">
           <span class="rhap__num">Ε΄</span>
-          <h3 class="rhap__title" data-i18n="s3.t">Τεχνική Υποστήριξη & Συντήρηση</h3>
+          <h3 class="rhap__title"><a href="syntirisi-istoselidas/" data-i18n="s3.t">Τεχνική Υποστήριξη & Συντήρηση</a></h3>
           <p class="rhap__desc" data-i18n="s3.d">Διασφαλίζουμε την ομαλή και ασφαλή λειτουργία των ψηφιακών σας υποδομών, με τακτικές ενημερώσεις, αντίγραφα ασφαλείας και συνεχή τεχνική υποστήριξη.</p>
           <span class="rhap__tags mono">Maintenance · Security · Backup</span>
         </li>
         <li class="rhap">
           <span class="rhap__num">ΣΤ΄</span>
-          <h3 class="rhap__title" data-i18n="s4.t">SEO & Ψηφιακή Παρουσία</h3>
+          <h3 class="rhap__title"><a href="seo-chios/" data-i18n="s4.t">SEO & Ψηφιακή Παρουσία</a></h3>
           <p class="rhap__desc" data-i18n="s4.d">Ενισχύουμε την οργανική προβολή της επιχείρησής σας μέσω τεχνικής βελτιστοποίησης SEO και αποτελεσματικής διαχείρισης της παρουσίας σας στην Google.</p>
           <span class="rhap__tags mono">Technical SEO · Local SEO · Google Business</span>
         </li>
         <li class="rhap">
           <span class="rhap__num">Ζ΄</span>
-          <h3 class="rhap__title" data-i18n="s5.t">Φιλοξενία & Ψηφιακή Υποδομή</h3>
+          <h3 class="rhap__title"><a href="syntirisi-istoselidas/" data-i18n="s5.t">Φιλοξενία & Ψηφιακή Υποδομή</a></h3>
           <p class="rhap__desc" data-i18n="s5.d">Παρέχουμε ολοκληρωμένες λύσεις κατοχύρωσης domain, φιλοξενίας ιστοσελίδων και επαγγελματικού email, με έμφαση στην ασφάλεια και την αξιοπιστία.</p>
           <span class="rhap__tags mono">Domain · Hosting · SSL · Email</span>
         </li>
@@ -446,6 +456,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=17"></script>
+  <script src="script.js?v=18"></script>
 </body>
 </html>
